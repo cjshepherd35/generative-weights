@@ -1,0 +1,1 @@
+using the idea of intrinsic dimension, this repo is about generating the weights for a large matrix and only having a subset of the matrix in memory for training in a language model. uses wiki-103 dataset.
